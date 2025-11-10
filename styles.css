@@ -1,0 +1,253 @@
+@font-face {
+  font-family: "Inconsolata";
+  src: url('assets/fonts/static/Inconsolata-Bold.ttf') format('truetype');
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Inconsolata";
+  src: url('assets/fonts/static/Inconsolata-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: "Inconsolata";
+  src: url('assets/fonts/static/Inconsolata-Medium.ttf') format('truetype');
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Inconsolata";
+  src: url('assets/fonts/static/Inconsolata-Regular.ttf') format('truetype');
+  font-weight: 400;
+}
+
+
+html,
+body {
+  height: 100%;
+  font-family: "Inconsolata";
+  font-weight: regular;
+  font-size: 16px;
+}
+
+body {
+  background-image: url('assets/images/background-desktop.png');
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  background-color: transparent;
+}
+
+#Coding-logo {
+  display: block;
+  margin: 25px auto;
+  width: 220px;
+  max-width: 90%;
+  height: auto;
+  object-fit: contain;
+}
+
+#pattern-top {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40%;
+  height: auto;
+  z-index: -1;
+}
+#pattern-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50%;
+  height: auto;
+  z-index: -1;
+}
+h1 {
+  max-width: 700px;
+  line-height: 60px;
+  color: white;
+  font-size: 45px;
+  font-family: "Inconsolata";
+}
+
+p {
+  color: hsl(245, 15%, 58%);
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  margin: 30px auto;
+  width: 400px;
+
+}
+
+label {
+  font-size: 18px;
+  color: white;
+  font-weight: 500;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+#upload-avatar, #field-name, #field-email, #field-git {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+label {
+  align-self: flex-start; 
+}
+
+
+#drop-area {
+  height: 100px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 15px;
+  background-color: hsl(245, 15%, 58%, 0.2);
+  border: 2px dashed hsl(245, 15%, 58%, 0.5);
+}
+
+#img-view img.upload-icon {
+  width: 30px;
+  padding: 8px;
+  background-color: hsl(245, 15%, 58%, 0.2);
+  border: 1px solid hsl(245, 15%, 58%, 0.5);
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+#img-view {
+  width: 100%;
+  height: 100%;
+  align-content: center;
+}
+
+#img-view p {
+  font-size: 17px;
+}
+
+#drop-info {
+  display: block;
+  color: hsl(245, 15%, 58%);
+  font-size: 12px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+#name,
+#email,
+#git {
+  height: 30px;
+  padding: 10px;
+  border-radius: 15px;
+  background-color: hsl(245, 15%, 58%, 0.2);
+  border: 2px solid hsl(245, 15%, 58%, 0.5);
+  color: hsl(245, 15%, 58%);
+}
+
+#name:focus, #email:focus,
+#git:focus {
+  background-color: hsl(245, 15%, 58%, 0.5);
+  outline: none;
+}
+
+::placeholder {
+  font-family: "Inconsolata";
+  font-weight: regular;
+  font-size: 16px;
+  color: hsl(245, 15%, 58%);
+}
+
+#submit {
+  width: 100%;
+  height: 50px;
+  padding: 10px;
+  border-radius: 15px;
+  background-color: hsl(7, 88%, 67%);
+  border: 2px solid hsla(246, 15%, 58%, 0);
+  font-family: "Inconsolata";
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+  display: block;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: all ease-in-out 0.4s;
+  justify-content: center;
+}
+
+#submit:hover {
+  background-color: transparent;
+  border: 2px solid hsla(7, 88%, 67%);
+  color: hsla(7, 88%, 67%);
+}
+
+#main-content,
+#confirmation-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* vertical centering */
+  transition: transform 0.7s cubic-bezier(.77,0,.18,1);
+  will-change: transform;
+  text-align: center;
+}
+
+#main-content {
+  z-index: 2;
+  background: transparent;
+  transform: translateX(0);
+  transition: transform 0.7s cubic-bezier(.77,0,.18,1);
+}
+
+#confirmation-content {
+  z-index: 3;
+  background: transparent;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(100vw);
+  transition: transform 0.7s cubic-bezier(.77,0,.18,1), opacity 0.3s;
+}
+
+.slide-left #main-content {
+  transform: translateX(-100vw);
+}
+
+.slide-left #confirmation-content {
+  transform: translateX(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.attribution {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100vw;
+  text-align: center;
+  font-size: 14px;
+  color: #fff;
+  background: transparent;
+  z-index: 10;
+  pointer-events: auto;
+  padding: 10px 0;
+}
