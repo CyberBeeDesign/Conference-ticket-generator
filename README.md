@@ -5,10 +5,10 @@
 The Conference Ticket Generator is a single-page web application that allows users to generate a personalized ticket for the "Coding Conf 2025". Users can upload their avatar, enter their name, email, and GitHub username, and instantly receive a visually styled ticket with their details and a unique ticket number.
 
 ### Starting page
-<img width="2998" height="2204" alt="Starting page" src="https://github.com/user-attachments/assets/e8b0b5a1-8f9f-46b8-ad89-643b8f5e343d" />
+![desktop-design-form](https://github.com/user-attachments/assets/59899857-5650-458b-b398-e5f3dcf960d5)
 
 ### Confirmation page
-<img width="3018" height="2206" alt="Confirmation page" src="https://github.com/user-attachments/assets/ff7737f0-dbb5-4290-81ac-19fe145abe7e" />
+![desktop-design-ticket](https://github.com/user-attachments/assets/92b11e66-9966-4b91-ba2c-a6e2d42c5560)
 
 
 
@@ -34,3 +34,4 @@ The goal of this project is to provide a fun, interactive way for users to gener
 ---
 
 **Coded by [MadeByKam](https://madebykam.com/)**
+
